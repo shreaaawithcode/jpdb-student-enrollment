@@ -1,0 +1,11 @@
+.env
+*.env
+config.local.js
+secrets.js
+nbproject/private/
+build/
+dist/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
